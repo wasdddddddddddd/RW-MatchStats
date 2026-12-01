@@ -1,0 +1,9 @@
+﻿{
+  "name": "RW-MatchStats",
+  "internalName": "matchstats",
+  "author": "RWLB",
+  "main": "rw.matchstats.MatchStatsPlugin",
+  "description": "比赛战报：开局设置、胜负、有效伤害、延迟、击毁时间、空战交换、指令 APM 和原生统计曲线",
+  "version": "1.8.14",
+  "supportedVersions": ">= 1.0.0"
+}
